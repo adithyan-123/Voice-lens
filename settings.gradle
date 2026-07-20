@@ -1,4 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "Tesseract-AndroidOCR"
 include ':app'
-include ':app', ':tess-two'
-include ':libraries:tess-two'
-project(':tess-two').projectDir = new File('libraries/tess-two')
+//include ':libraries:tess-two'

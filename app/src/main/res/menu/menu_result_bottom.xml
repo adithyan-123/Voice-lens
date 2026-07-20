@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_copy"
+        android:title="Copy"
+        android:icon="@drawable/ic_copy"
+        android:showAsAction="always" />
+    <item
+        android:id="@+id/action_save_pdf"
+        android:title="Save PDF"
+        android:icon="@drawable/ic_pdf"
+        android:showAsAction="always" />
+    <item
+        android:id="@+id/action_save_wav"
+        android:title="Save audio"
+        android:icon="@drawable/ic_audio"
+        android:showAsAction="always" />
+    <item
+        android:id="@+id/action_share"
+        android:title="Share"
+        android:icon="@drawable/ic_share"
+        android:showAsAction="always" />
+</menu>

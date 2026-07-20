@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Empty menu — BottomAppBar needs a menu reference but we want no items shown.
+     The three-dot overflow is gone because there are no menu items. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+</menu>

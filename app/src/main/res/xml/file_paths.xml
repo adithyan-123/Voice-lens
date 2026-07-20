@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- capturePhoto() in MainActivity writes to getCacheDir() -->
+    <cache-path name="camera_images" path="." />
+
+    <!-- covers getExternalCacheDir() just in case -->
+    <external-cache-path name="external_camera_images" path="." />
+
+    <!-- covers getFilesDir()-based temp files if you add any later -->
+    <files-path name="internal_files" path="." />
+</paths>

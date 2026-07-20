@@ -1,23 +1,14 @@
-buildscript {
-    repositories {
-        mavenCentral()
-    }
-    dependencies {
-        classpath 'com.android.tools.build:gradle:1.2.3'
-    }
+plugins {
+    id 'com.android.library'
 }
 
-apply plugin: 'com.android.library'
-
 android {
-
-    compileSdkVersion 22
-    buildToolsVersion "22.0.1"
-
+    namespace 'com.googlecode.tesseract.android'
+    compileSdk 35
 
     defaultConfig {
-        minSdkVersion 15
-        targetSdkVersion 22
+        minSdk 21
+        targetSdk 35
     }
 
     sourceSets.main {
@@ -27,5 +18,9 @@ android {
         res.srcDirs = ['res']
         jniLibs.srcDirs = ['libs']
     }
-}
 
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

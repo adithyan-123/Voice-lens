@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ PicEdd Material 3 Expressive — Dark ============ -->
+
+    <color name="md_primary">#53DBD1</color>
+    <color name="md_on_primary">#003734</color>
+    <color name="md_primary_container">#00504C</color>
+    <color name="md_on_primary_container">#74F8EE</color>
+
+    <color name="md_secondary">#B0CCCB</color>
+    <color name="md_on_secondary">#1B3534</color>
+    <color name="md_secondary_container">#324B4B</color>
+    <color name="md_on_secondary_container">#CCE8E7</color>
+
+    <color name="md_tertiary">#B3C8E8</color>
+    <color name="md_on_tertiary">#1C314A</color>
+    <color name="md_tertiary_container">#334761</color>
+    <color name="md_on_tertiary_container">#D3E4FF</color>
+
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+
+    <color name="md_background">#101414</color>
+    <color name="md_on_background">#E0E3E2</color>
+    <color name="md_surface">#101414</color>
+    <color name="md_on_surface">#E0E3E2</color>
+    <color name="md_surface_variant">#3F4948</color>
+    <color name="md_on_surface_variant">#BEC9C7</color>
+
+    <color name="md_outline">#899391</color>
+    <color name="md_outline_variant">#3F4948</color>
+
+    <color name="md_surface_container_lowest">#0B0F0F</color>
+    <color name="md_surface_container_low">#191C1C</color>
+    <color name="md_surface_container">#1D2020</color>
+    <color name="md_surface_container_high">#272B2A</color>
+    <color name="md_surface_container_highest">#323635</color>
+
+    <color name="md_inverse_surface">#E0E3E2</color>
+    <color name="md_inverse_on_surface">#2D3131</color>
+    <color name="md_inverse_primary">#006A65</color>
+    <color name="md_scrim">#000000</color>
+
+    <color name="hero_gradient_start">#00504C</color>
+    <color name="hero_gradient_end">#334761</color>
+</resources>

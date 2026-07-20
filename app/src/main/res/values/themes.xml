@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.PicEdd" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+
+        <!-- Tertiary -->
+        <item name="colorTertiary">@color/md_tertiary</item>
+        <item name="colorOnTertiary">@color/md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/md_on_tertiary_container</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/md_error</item>
+        <item name="colorOnError">@color/md_on_error</item>
+        <item name="colorErrorContainer">@color/md_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_on_error_container</item>
+
+        <!-- Surface / background -->
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorOnBackground">@color/md_on_background</item>
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+
+        <item name="colorSurfaceContainerLowest">@color/md_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/md_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/md_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/md_surface_container_highest</item>
+
+        <item name="colorOutline">@color/md_outline</item>
+        <item name="colorOutlineVariant">@color/md_outline_variant</item>
+
+        <item name="colorSurfaceInverse">@color/md_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/md_inverse_on_surface</item>
+        <item name="colorPrimaryInverse">@color/md_inverse_primary</item>
+
+        <!-- System bars follow theme -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="q">false</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+
+        <!-- ===== Expressive shape scale — bigger, bolder corners ===== -->
+        <item name="shapeAppearanceCornerExtraSmall">@style/ShapeAppearance.PicEdd.ExtraSmall</item>
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.PicEdd.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.PicEdd.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.PicEdd.Large</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.PicEdd.ExtraLarge</item>
+
+        <!-- ===== Expressive type scale — bolder headlines ===== -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.PicEdd.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.PicEdd.HeadlineMedium</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.PicEdd.TitleLarge</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PicEdd.BodyLarge</item>
+
+        <item name="materialButtonStyle">@style/Widget.PicEdd.Button</item>
+        <item name="extendedFloatingActionButtonStyle">@style/Widget.PicEdd.ExtendedFab</item>
+        <item name="floatingActionButtonStyle">@style/Widget.PicEdd.Fab</item>
+        <item name="materialCardViewStyle">@style/Widget.PicEdd.Card</item>
+        <item name="chipStyle">@style/Widget.PicEdd.Chip</item>
+        <item name="bottomAppBarStyle">@style/Widget.PicEdd.BottomAppBar</item>
+    </style>
+
+    <!-- ===== Shape appearances ===== -->
+    <style name="ShapeAppearance.PicEdd.ExtraSmall" parent="ShapeAppearance.Material3.Corner.ExtraSmall">
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="ShapeAppearance.PicEdd.Small" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="ShapeAppearance.PicEdd.Medium" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeAppearance.PicEdd.Large" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSize">28dp</item>
+    </style>
+    <style name="ShapeAppearance.PicEdd.ExtraLarge" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSize">36dp</item>
+    </style>
+    <!-- Asymmetric "expressive" shape used on the hero card only -->
+    <style name="ShapeAppearance.PicEdd.Hero" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSizeTopLeft">36dp</item>
+        <item name="cornerSizeTopRight">36dp</item>
+        <item name="cornerSizeBottomRight">36dp</item>
+        <item name="cornerSizeBottomLeft">8dp</item>
+    </style>
+
+    <!-- ===== Typography ===== -->
+    <style name="TextAppearance.PicEdd.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.PicEdd.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.PicEdd.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.PicEdd.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:lineSpacingExtra">4sp</item>
+    </style>
+
+    <!-- ===== Widget styles ===== -->
+    <style name="Widget.PicEdd.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">20dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="Widget.PicEdd.ExtendedFab" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Primary">
+        <item name="shapeAppearance">@style/ShapeAppearance.PicEdd.Large</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <style name="Widget.PicEdd.Fab" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="shapeAppearance">@style/ShapeAppearance.PicEdd.Large</item>
+    </style>
+
+    <style name="Widget.PicEdd.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="shapeAppearance">@style/ShapeAppearance.PicEdd.Large</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cardBackgroundColor">@color/md_surface_container</item>
+    </style>
+
+    <style name="Widget.PicEdd.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="shapeAppearance">@style/ShapeAppearance.PicEdd.ExtraSmall</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.PicEdd.BottomAppBar" parent="Widget.Material3.BottomAppBar">
+        <item name="backgroundTint">@color/md_surface_container</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Legacy alias: AndroidManifest.xml (and possibly other code) still references
+         "@style/AppTheme" from before this redesign. Keeping this alias means you
+         don't have to hunt down every reference — it just points at the new theme. -->
+    <style name="AppTheme" parent="Theme.PicEdd" />
+
+</resources>
